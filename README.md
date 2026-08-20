@@ -73,6 +73,12 @@ peon preview session.start     # hear a category
 Any other CESP v1.0 player can consume the pack directly — it is just `openpeon.json` plus
 `sounds/`.
 
+## Status
+
+v0.2.0, on local trial. Not submitted to the OpenPeon registry: the registry requires a
+`license`, and this is commercial game audio we cannot license. That decision, along with the
+submission runbook and a draft registry entry, is in [`SUBMISSION.md`](SUBMISSION.md).
+
 ## Not in the pack
 
 `simlish-audition-v3_2/` holds the raw, uncurated downloads (including the 11.7-second angry

@@ -8,7 +8,12 @@ The audio in `sounds/` originates from commercial Sims game assets that were red
 third-party community sites. We make **no claim of ownership** over that audio and we make **no
 claim about its licensing status** — we cannot substantiate one, so we do not assert one. The
 manifest therefore carries no `license` field. Treat this pack as personal, non-commercial fan
-use; do not redistribute it as if it were licensed material.
+use; do not redistribute it as if it were licensed material. This is why `openpeon.json` carries
+no `license` field and the repository has no `LICENSE` file — see `SUBMISSION.md`, where that
+omission is the open blocker on registry submission.
+
+If you hold rights in any of this audio and want it taken down, open an issue on the repository
+and it will be removed.
 
 ## Final files
 
@@ -32,7 +37,7 @@ being said, as opposed to knowing only the emotional/contextual function of the 
 | `sounds/simlish-angry-male.mp3` | `male1-angry0.mp3` | The Sims 3 Mobile (voice asset) | https://www.101soundboards.com/sounds/32932789-68-sfx-male1-angry0 | No — contextual only ("angry"). |
 | `sounds/sfx-minigame-success.mp3` | `minigame-success.mp3` | The Sims 3 Mobile (UI sound) | https://www.101soundboards.com/sounds/32932791-24-minigame-success | N/A — non-verbal UI sting. |
 | `sounds/sfx-wish-fulfilled.mp3` | `wish-fulfilled.mp3` | The Sims 3 Mobile (UI sound) | https://www.101soundboards.com/sounds/32932729-46-wish-fufilled | N/A — non-verbal UI sting. |
-| `sounds/dag-dag.mp3` | `dag-dag.mp3` | **Source not recorded — supplied directly by the pack author**, not by the audition downloader. | *unknown — needs filling in* | **Claimed** — identified as "Dag Dag" (goodbye) by the contributor, not by us. |
+| `sounds/dag-dag.mp3` | `dag-dag.mp3` | **⚠️ Unrecorded.** Supplied directly by the pack author rather than through the audition downloader. | **⚠️ Unknown — must be filled in before submission** | **Claimed, not verified.** "Dag Dag" (goodbye) is the contributor's identification; we did not confirm it the way we confirmed Sul Sul. |
 
 Labels in `openpeon.json` follow the same rule: only the two Sul Sul clips are labelled with a
 Simlish phrase. The other six voice clips are labelled by voice and register
