@@ -1,0 +1,13 @@
+# Raw, uncurated audition downloads and working source material.
+# Never publish these: they include untrimmed and unselected audio.
+simlish-audition/
+simlish-audition-v3_2/
+simlish-peon-source/
+simlish-peon-source-v2/
+.simlish-cache/
+
+# Build/scratch
+*.tmp
+.tmp/
+__pycache__/
+venv/
