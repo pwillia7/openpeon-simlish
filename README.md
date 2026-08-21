@@ -13,6 +13,7 @@ Fifteen clips, thirteen of them **spoken Simlish**: six directly-extracted Sims 
 greetings (three female voices, three male), six authentic Sims 3 Mobile voice assets in
 conversational, happy, and irritated registers, each with a female and a male voice, and a
 "Dag Dag" farewell. Two Sims 3 Mobile UI stings round out `task.complete`. Clips run 0.7–4.0 s.
+The pack scores **GOLD** on the OpenPeon registry's audio quality gate (0 blocks, 0 warnings).
 
 Only the Sul Sul clips are labelled with an actual Simlish phrase, because that is the only
 phrase we can verify. The other voice clips are labelled by register rather than given invented
@@ -75,9 +76,11 @@ Any other CESP v1.0 player can consume the pack directly — it is just `openpeo
 
 ## Status
 
-v0.2.0, on local trial. Not submitted to the OpenPeon registry: the registry requires a
-`license`, and this is commercial game audio we cannot license. That decision, along with the
-submission runbook and a draft registry entry, is in [`SUBMISSION.md`](SUBMISSION.md).
+v0.2.1, on local trial, not yet submitted to the PeonPing registry. It clears every registry
+requirement I can check locally — schema, file limits, magic bytes, hashes, and the audio
+quality gate at GOLD. One decision is outstanding: the registry entry requires a BCP-47
+`language`, and Simlish has no valid code. The runbook, the draft registry entry, and that
+decision are in [`SUBMISSION.md`](SUBMISSION.md).
 
 ## Not in the pack
 

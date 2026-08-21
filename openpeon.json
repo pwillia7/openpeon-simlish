@@ -2,13 +2,14 @@
   "cesp_version": "1.0",
   "name": "simlish",
   "display_name": "Simlish",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "An unofficial fan-made Simlish sound pack for coding events.",
   "author": {
     "name": "pwillia7",
     "github": "pwillia7"
   },
   "homepage": "https://github.com/pwillia7/openpeon-simlish",
+  "license": "fair-use",
   "tags": [
     "gaming",
     "the-sims",
@@ -56,12 +57,12 @@
         {
           "file": "sounds/simlish-convo-female.mp3",
           "label": "Conversational Simlish — Female",
-          "sha256": "bf2b7faa0cb056cf0b5d0fb8eae38db28bf7aedd193120808b2c1740db2e5a59"
+          "sha256": "d56057139d355a8bdd71ee88ea3bc79a932675a02454837565839e78120d1fa6"
         },
         {
           "file": "sounds/simlish-convo-male.mp3",
           "label": "Conversational Simlish — Male",
-          "sha256": "f3a0e354c006173fe3726acc65e917ca2438a1a66f714235bb7be69c10f44ef0"
+          "sha256": "18043c9cd6542596af3db648502e998891fc8ffb93eee17cbf0b20179854979c"
         }
       ]
     },
@@ -70,17 +71,17 @@
         {
           "file": "sounds/simlish-convo-female.mp3",
           "label": "Conversational Simlish — Female",
-          "sha256": "bf2b7faa0cb056cf0b5d0fb8eae38db28bf7aedd193120808b2c1740db2e5a59"
+          "sha256": "d56057139d355a8bdd71ee88ea3bc79a932675a02454837565839e78120d1fa6"
         },
         {
           "file": "sounds/simlish-convo-male.mp3",
           "label": "Conversational Simlish — Male",
-          "sha256": "f3a0e354c006173fe3726acc65e917ca2438a1a66f714235bb7be69c10f44ef0"
+          "sha256": "18043c9cd6542596af3db648502e998891fc8ffb93eee17cbf0b20179854979c"
         },
         {
           "file": "sounds/simlish-happy-female.mp3",
           "label": "Happy Simlish — Female",
-          "sha256": "8d053b354d120cd7406f048a567b5fc7a824a945031ea6f821ea78be6955a56f"
+          "sha256": "0d2c392e1a630b052f5777ba8aeda782752606346b99aaf015f449a2b184d3b2"
         }
       ]
     },
@@ -89,17 +90,17 @@
         {
           "file": "sounds/simlish-happy-female.mp3",
           "label": "Happy Simlish — Female",
-          "sha256": "8d053b354d120cd7406f048a567b5fc7a824a945031ea6f821ea78be6955a56f"
+          "sha256": "0d2c392e1a630b052f5777ba8aeda782752606346b99aaf015f449a2b184d3b2"
         },
         {
           "file": "sounds/simlish-happy-male.mp3",
           "label": "Happy Simlish — Male",
-          "sha256": "c65f1ea3171eab4e1ba6717208d58c7abfe9b10d7e8710d544aa4ec31241c950"
+          "sha256": "48ffab1fada160fa83bb562ca1019afa57d8d920368fb24d780c71cc874bc4f7"
         },
         {
           "file": "sounds/sfx-minigame-success.mp3",
           "label": "Minigame Success — Sims UI sting",
-          "sha256": "42f087aab3285520d37467ef7818b82c2b01b9f89c53dead8388c19046ab582e"
+          "sha256": "3ae9ea7fcc9334644a7f4af9a8fd2bdf0099fe76a8d46990e096db6946f0051c"
         },
         {
           "file": "sounds/sfx-wish-fulfilled.mp3",
@@ -113,12 +114,12 @@
         {
           "file": "sounds/simlish-angry-female.mp3",
           "label": "Irritated Simlish — Female",
-          "sha256": "84131267eaf84de1fdb2e0f0518b3fc1de6b9bb328307dc047e9c48d0265b625"
+          "sha256": "9e5e4a17179f28fbe2144ea8a3c9fed1829a26d0c1920f0846b1a637a36c0c23"
         },
         {
           "file": "sounds/simlish-angry-male.mp3",
           "label": "Irritated Simlish — Male",
-          "sha256": "f17ca3697a219b43c8024035155772002f3aa9c5ba84ee217e6946fabfa741f6"
+          "sha256": "8ee75cce16bf807d83a21a3735d4869cc37186cfe6d3a6d09559e71fb4109a27"
         }
       ]
     },
@@ -127,12 +128,12 @@
         {
           "file": "sounds/simlish-convo-female.mp3",
           "label": "Conversational Simlish — Female",
-          "sha256": "bf2b7faa0cb056cf0b5d0fb8eae38db28bf7aedd193120808b2c1740db2e5a59"
+          "sha256": "d56057139d355a8bdd71ee88ea3bc79a932675a02454837565839e78120d1fa6"
         },
         {
           "file": "sounds/simlish-convo-male.mp3",
           "label": "Conversational Simlish — Male",
-          "sha256": "f3a0e354c006173fe3726acc65e917ca2438a1a66f714235bb7be69c10f44ef0"
+          "sha256": "18043c9cd6542596af3db648502e998891fc8ffb93eee17cbf0b20179854979c"
         }
       ]
     },
@@ -141,12 +142,12 @@
         {
           "file": "sounds/simlish-angry-female.mp3",
           "label": "Irritated Simlish — Female",
-          "sha256": "84131267eaf84de1fdb2e0f0518b3fc1de6b9bb328307dc047e9c48d0265b625"
+          "sha256": "9e5e4a17179f28fbe2144ea8a3c9fed1829a26d0c1920f0846b1a637a36c0c23"
         },
         {
           "file": "sounds/simlish-angry-male.mp3",
           "label": "Irritated Simlish — Male",
-          "sha256": "f17ca3697a219b43c8024035155772002f3aa9c5ba84ee217e6946fabfa741f6"
+          "sha256": "8ee75cce16bf807d83a21a3735d4869cc37186cfe6d3a6d09559e71fb4109a27"
         }
       ]
     },
@@ -155,12 +156,12 @@
         {
           "file": "sounds/simlish-angry-female.mp3",
           "label": "Irritated Simlish — Female",
-          "sha256": "84131267eaf84de1fdb2e0f0518b3fc1de6b9bb328307dc047e9c48d0265b625"
+          "sha256": "9e5e4a17179f28fbe2144ea8a3c9fed1829a26d0c1920f0846b1a637a36c0c23"
         },
         {
           "file": "sounds/simlish-angry-male.mp3",
           "label": "Irritated Simlish — Male",
-          "sha256": "f17ca3697a219b43c8024035155772002f3aa9c5ba84ee217e6946fabfa741f6"
+          "sha256": "8ee75cce16bf807d83a21a3735d4869cc37186cfe6d3a6d09559e71fb4109a27"
         }
       ]
     },

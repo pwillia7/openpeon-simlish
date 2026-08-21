@@ -56,12 +56,17 @@ Raw downloads live in `simlish-audition-v3_2/` (git-ignored, never published).
   silence was trimmed with a ~40 ms pre-roll before the first speech onset. Peak level is
   unchanged from the source in every case, so no speech onset was clipped. Nothing was cut
   from the middle of an utterance, and no clip was shortened to hit a duration target. Files
-  were re-encoded (LAME VBR ~q4, 22.05 kHz mono, matching the source rate) so the trim points
-  are sample-accurate rather than MP3-frame-rounded.
+  were re-encoded (LAME 96 kbps CBR, 22.05 kHz mono, matching the source rate) so the trim
+  points are sample-accurate rather than MP3-frame-rounded. Each is a single lossy generation
+  from the original download, not a re-encode of a re-encode. 96 kbps is comfortably above the
+  registry quality gate's 64 kbps floor and above every source's own bitrate, so the container
+  is not the limiting factor.
 - The most significant trim is `simlish-angry-male.mp3`, whose source began with 1.39 s of
   digital silence — unacceptable lead-in for a notification.
-- **The two UI stings** — cover-art stream dropped, audio stream copied byte-for-byte. No trim,
-  no re-encode; durations are identical to the source.
+- **The two UI stings** — cover-art stream dropped, audio stream copied byte-for-byte, no
+  re-encode. `wish-fulfilled` is otherwise untouched. `minigame-success` had 663 ms of trailing
+  dead air, which the registry quality gate flags above 500 ms, so its tail was frame-copied off
+  at 0.80 s; the audible content ends at 0.64 s and is untouched.
 - **`dag-dag.mp3`** — copied byte-for-byte as supplied (0.72 s, 48 kHz stereo; the rest of the
   pack is mono, which players handle fine). No trim, no re-encode. It has no leading or trailing
   silence and its level sits inside the pack's existing range. **Its provenance is a gap:** the
