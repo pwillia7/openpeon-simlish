@@ -1,6 +1,6 @@
 # Audio TODO
 
-v0.2.0 ships thirteen clips of authentic spoken Simlish (plus two UI stings), but only
+v0.3.0 ships nineteen clips of authentic spoken Simlish (plus two UI stings), but only
 **"Sul Sul"** is a phrase we independently verified — "Dag Dag" is taken on the contributor's
 word. Everything else is honest-but-generic conversational, happy, or irritated speech.
 The next revision should close that gap.
@@ -28,11 +28,13 @@ phrase in it. Contextual asset names ("happy0", "angry0") are not evidence of sp
 
 ## Known work items
 
-1. **Record where `dag-dag.mp3` came from.** It was supplied directly rather than through the
-   audition downloader, so `SOURCES.md` has an empty provenance row: game, rip, and source page
-   are all unknown, and the "Dag Dag" identification is the contributor's. This is the one
-   outstanding blocker on publishing the pack anywhere public. A second farewell voice would
-   also be welcome — `session.end` has only one clip.
+1. **Replace or document `dag-dag.mp3`.** Two problems in one file. Its provenance row in
+   `SOURCES.md` is empty — game, rip, and source page unknown, and the "Dag Dag" identification
+   is the contributor's rather than ours. It also carries audible background noise that survives
+   filtering: five chains were auditioned (band-limit, two FFT denoise strengths,
+   non-local-means) and none helped, because the noise sits inside the speech band and the clip
+   has no noise-only region to profile from. A cleaner `Dag Dag` from a known source fixes both
+   at once, and would let `session.end` carry more than one clip.
 2. **The Bustin' Out source is a dead end for goodbyes.**
    `simlish-audition-v3_2/03-goodbye-needs-trim/bustin-out-angry-05-bye-TRIM-ME.mp3` is the
    game's *angry* speech bank: 11.67 s holding roughly ten separate assets separated by silence,
@@ -44,11 +46,10 @@ phrase in it. Contextual asset names ("happy0", "angry0") are not evidence of sp
 3. **Prefer speech over SFX.** The two UI stings in `task.complete` are the pack's whole
    non-verbal budget. Future versions should grow by adding recognizable spoken Simlish, not
    more grunts, stings, and UI blips.
-4. **Widen the irritated categories.** `task.error`, `resource.limit`, and `user.spam` have only
-   two choices each, because `female1-angry0` and `male1-angry0` are the pack's entire irritated
-   inventory. `input.required` and `task.acknowledge` are likewise capped at the two
-   conversational clips. More angry/attention-getting spoken Simlish is the single highest-value
-   addition after the phrase list above.
+4. **Widen the irritated pool.** `task.error`, `resource.limit`, and `user.spam` share four
+   clips, all split from `female1-angry0` and `male1-angry0` — the pack's entire irritated
+   inventory. Splitting bought variety but not new material; more angry and attention-getting
+   spoken Simlish is the highest-value addition after the phrase list above.
 5. **Source new audio, do not recycle the earlier passes.** `simlish-peon-source/` and
    `simlish-peon-source-v2/` are abandoned earlier attempts built from The Sims: Bustin' Out
    grunts and situational barks. They are kept only as history and are **out of scope** for this
@@ -56,3 +57,10 @@ phrase in it. Contextual asset names ("happy0", "angry0") are not evidence of sp
    extend it with a fresh curated download of real spoken Simlish, not by dredging those.
    (One useful note salvaged from that pass: its `hiya` clips are **not** greetings — they
    turned out to be karate/action sounds.)
+
+## Splitting
+
+The six Sims 3 Mobile assets each held several separate utterances, and splitting them at the
+gaps took the pack from 6 speech clips to 13 (see `SOURCES.md` → Processing). That lever is now
+spent: `simlish-happy-male` and `simlish-angry-female` have no interior silence left to split on,
+and every other source is already fully divided. Further variety has to come from new audio.

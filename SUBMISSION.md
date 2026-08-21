@@ -17,12 +17,12 @@ repo wins):
 
 | Requirement | Source | Status |
 |---|---|---|
-| Format `.wav` / `.mp3` / `.ogg` | create | ✅ 15/15 MP3, all `audio/mpeg` under `file --mime-type` |
-| ≤1 MB per file, ≤50 MB total | create + spec | ✅ largest 48.6 KB, 366 KB total |
+| Format `.wav` / `.mp3` / `.ogg` | create | ✅ 22/22 MP3, all `audio/mpeg` under `file --mime-type` |
+| ≤1 MB per file, ≤50 MB total | create + spec | ✅ largest 46 KB, 363 KB total |
 | Filename charset | create + spec | ✅ |
-| Clips 1–5 s | create | ⚠️ 13/15 in band; `dag-dag.mp3` 0.72 s and `sfx-minigame-success.mp3` 0.83 s sit just under. Both well clear of the 0.1 s block. |
-| 2–3 sounds per category | create | ⚠️ met everywhere except `session.end`, which has **one** clip |
-| `sha256` on every sound | spec §10 | ✅ 15/15 |
+| Clips 1–5 s | create | ⚠️ mostly in band; a few split fragments and `dag-dag.mp3` run 0.6–1.0 s. All well clear of the 0.1 s block, and short suits a notification. |
+| 2–3 sounds per category | create | ✅ 3–6 everywhere except `session.end`, which has **one** clip |
+| `sha256` on every sound | spec §10 | ✅ 22/22 |
 | `author.github` | spec §10 | ✅ `pwillia7` |
 | `license` | spec §10 | ✅ `fair-use` — see below |
 | `language` | registry schema (required) | ✅ `en` — see below |
@@ -73,7 +73,7 @@ registry listing invites exactly that question.
 **4. Tag and push.** The registry pins an immutable ref, so tag only the tested tree:
 
 ```sh
-git tag v0.2.1 && git push origin v0.2.1
+git tag v0.3.0 && git push origin v0.3.0
 ```
 
 **5. Recompute the entry values** — any audio or manifest change invalidates all three:
@@ -91,7 +91,7 @@ name uniqueness, and runs the audio quality gate. Then a maintainer reviews.
 
 ### Draft entry
 
-Values current as of pack v0.2.1. `trust_tier` is `community` per CONTRIBUTING — CI recomputes
+Values current as of pack v0.3.0. `trust_tier` is `community` per CONTRIBUTING — CI recomputes
 it from the GitHub account anyway, and it is a recommendation to the reviewer, not a claim.
 `quality` is assigned by the gate; do not set it yourself.
 
@@ -99,7 +99,7 @@ it from the GitHub account anyway, and it is a recommendation to the reviewer, n
 {
   "name": "simlish",
   "display_name": "Simlish",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "An unofficial fan-made Simlish sound pack for coding events.",
   "author": { "name": "pwillia7", "github": "pwillia7" },
   "trust_tier": "community",
@@ -109,12 +109,12 @@ it from the GitHub account anyway, and it is a recommendation to the reviewer, n
   ],
   "language": "en",
   "license": "fair-use",
-  "sound_count": 15,
-  "total_size_bytes": 365785,
+  "sound_count": 22,
+  "total_size_bytes": 372685,
   "source_repo": "pwillia7/openpeon-simlish",
-  "source_ref": "v0.2.1",
+  "source_ref": "v0.3.0",
   "source_path": ".",
-  "manifest_sha256": "f233634454e5bb86064bc563e92bf0f8238425bb1da1a512e6d8dd950404b094",
+  "manifest_sha256": "34a199ab5089398c1d0f70247d8cab4b65a731c35d01ee2a458361ca53a4d715",
   "tags": ["gaming", "the-sims", "simlish", "voice", "fan-made"],
   "preview_sounds": ["sul-sul-female.mp3", "simlish-happy-male.mp3"],
   "added": "TODO — submission date, YYYY-MM-DD",
@@ -136,3 +136,5 @@ registry entry, open another PR. Registry entries are immutable per version.
 - Relative loudness of `dag-dag.mp3` (48 kHz stereo) against the rest (22–32 kHz mono). The gate
   measures pack spread at 9.4 LU, inside the 15 LU GOLD bar, but ears beat meters.
 - Whether `session.end`'s single clip needs a second voice to meet the 2–3 per category guidance.
+- Whether any of the 13 split fragments sounds truncated on its own. They were split inside
+  measured silence, but nobody has signed off on them by ear individually.

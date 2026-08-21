@@ -9,46 +9,47 @@ It follows the [CESP v1.0](https://github.com/PeonPing/openpeon) sound pack spec
 
 ## What's in it
 
-Fifteen clips, thirteen of them **spoken Simlish**: six directly-extracted Sims 3 "Sul Sul"
-greetings (three female voices, three male), six authentic Sims 3 Mobile voice assets in
-conversational, happy, and irritated registers, each with a female and a male voice, and a
-"Dag Dag" farewell. Two Sims 3 Mobile UI stings round out `task.complete`. Clips run 0.7–4.0 s.
+Twenty-two clips, nineteen of them **spoken Simlish**: six directly-extracted Sims 3 "Sul Sul"
+greetings (three female voices, three male), twelve authentic Sims 3 Mobile voice clips in
+conversational, happy, and irritated registers across both voices, and a "Dag Dag" farewell. Two
+Sims 3 Mobile UI stings round out `task.complete`. Clips run 0.6–4.0 s and are loudness-matched
+to −20.4 LUFS, so nothing jumps out mid-session.
+
 The pack scores **GOLD** on the OpenPeon registry's audio quality gate (0 blocks, 0 warnings).
 
-Only the Sul Sul clips are labelled with an actual Simlish phrase, because that is the only
-phrase we can verify. The other voice clips are labelled by register rather than given invented
-transcriptions, and the two stings are labelled as non-verbal. Provenance for every file is in
-[`SOURCES.md`](SOURCES.md).
+Only the Sul Sul clips carry a verified Simlish phrase; the other voice clips are labelled by
+register rather than given invented transcriptions, and the stings are labelled as non-verbal.
+Provenance for every file is in [`SOURCES.md`](SOURCES.md).
 
 ## Event coverage
 
-Sounds are reused across categories rather than duplicated on disk, which is why fifteen files
-cover all nine categories.
+Sounds are reused across categories rather than duplicated on disk. Every category offers at
+least three choices except `session.end`, which has the single farewell clip.
 
 | Category | Sounds |
 |---|---|
-| `session.start` | Sul Sul — three female voices, three male |
-| `task.acknowledge` | Conversational — female, male |
-| `task.progress` | Conversational — female, male; happy female |
-| `task.complete` | Happy — female, male; minigame success, wish fulfilled |
-| `task.error` | Irritated — female, male |
-| `input.required` | Conversational — female, male |
-| `resource.limit` | Irritated — female, male |
-| `user.spam` | Irritated — female, male |
+| `session.start` | Sul Sul ×6 — three female voices, three male |
+| `task.acknowledge` | Conversational ×2 + Sul Sul ×2 — the greetings double as short upbeat acknowledgements |
+| `task.progress` | Conversational ×2 + happy female |
+| `task.complete` | Happy ×2 + minigame success, wish fulfilled |
+| `task.error` | Irritated ×3 |
+| `input.required` | Conversational ×2 + Sul Sul |
+| `resource.limit` | Irritated ×3 |
+| `user.spam` | Irritated ×3 |
 | `session.end` | Dag Dag |
 
 **All nine CESP categories are covered** — the six core ones plus the extended `task.progress`,
 `user.spam`, and `session.end`.
 
-`task.error`, `resource.limit`, and `user.spam` sit at two choices each because the irritated
-register is the only one that fits them and we have exactly two irritated clips; `session.end`
-has a single farewell. Widening those needs new source audio from a future audition batch, not a
+The three irritated categories share a pool of four clips, since that register is the only one
+that fits them. `session.end` has one clip. Widening either needs new source audio, not a
 remapping — see [`TODO_AUDIO.md`](TODO_AUDIO.md).
 
 ## Validate
 
 ```sh
-./scripts/validate-pack.sh
+./scripts/validate-pack.sh        # structure, sizes, hashes, coverage
+./scripts/preview-session.sh      # hear it as a simulated Claude Code session
 ```
 
 Checks file existence, per-file (1 MB) and total (50 MB) size limits, audio magic bytes,
@@ -76,7 +77,7 @@ Any other CESP v1.0 player can consume the pack directly — it is just `openpeo
 
 ## Status
 
-v0.2.1, on local trial, not yet submitted to the PeonPing registry. It clears every registry
+v0.3.0, on local trial, not yet submitted to the PeonPing registry. It clears every registry
 requirement I can check locally — schema, file limits, magic bytes, hashes, and the audio
 quality gate at GOLD. The runbook and a filled-in draft registry entry are in
 [`SUBMISSION.md`](SUBMISSION.md); what remains is the trial itself.
