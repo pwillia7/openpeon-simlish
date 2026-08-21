@@ -78,9 +78,8 @@ Any other CESP v1.0 player can consume the pack directly — it is just `openpeo
 
 v0.2.1, on local trial, not yet submitted to the PeonPing registry. It clears every registry
 requirement I can check locally — schema, file limits, magic bytes, hashes, and the audio
-quality gate at GOLD. One decision is outstanding: the registry entry requires a BCP-47
-`language`, and Simlish has no valid code. The runbook, the draft registry entry, and that
-decision are in [`SUBMISSION.md`](SUBMISSION.md).
+quality gate at GOLD. The runbook and a filled-in draft registry entry are in
+[`SUBMISSION.md`](SUBMISSION.md); what remains is the trial itself.
 
 ## Not in the pack
 

@@ -25,6 +25,7 @@ repo wins):
 | `sha256` on every sound | spec §10 | ✅ 15/15 |
 | `author.github` | spec §10 | ✅ `pwillia7` |
 | `license` | spec §10 | ✅ `fair-use` — see below |
+| `language` | registry schema (required) | ✅ `en` — see below |
 | Repo named `openpeon-*` | create | ✅ `pwillia7/openpeon-simlish` |
 | `LICENSE` file in repo | registry CONTRIBUTING ("recommended") | ❌ deliberately absent — see below |
 | Audio quality gate | registry CI | ✅ **GOLD**, 0 blocks, 0 warnings |
@@ -42,23 +43,16 @@ If you would rather match the larger `CC-BY-NC-4.0` cohort, that is a one-line c
 those packs are making a claim over Valve and Blizzard audio that is no better supported than
 ours would be.
 
-### The one thing still unresolved: `language`
+### On `language: "en"`
 
-`language` is **required** by `schema/registry-v1.schema.json`, with pattern
-`^[a-z]{2}(-[A-Z]{2})?$`. Simlish is a constructed language with no ISO 639-1 code, so **no
-valid value describes this pack.** The manifest omits the field (CESP allows that); the registry
-entry cannot.
+Settled by the pack author: **`en`.**
 
-The registry is entirely `en`/`ja`/`zh`/`ru`/etc. — no constructed-language precedent. Options:
-
-1. **Ask the maintainers** in the PR, or open an issue first. Best path: it is their schema, a
-   fan-Simlish pack is a reasonable edge case, and the answer becomes precedent.
-2. **Put `en`** — defensible on the grounds that every *label* and all metadata are English even
-   though no clip is. This contradicts the original instruction for this pack ("do not set
-   language to en, Simlish is not English"), so it needs an explicit decision, not a default.
-3. **Don't submit.** The pack installs fine from this repo via `peon packs install-local`.
-
-Leave `language` as `TODO` in the draft below until this is settled.
+`language` is required by `schema/registry-v1.schema.json` with pattern
+`^[a-z]{2}(-[A-Z]{2})?$`. Simlish is a constructed language with no ISO 639-1 code and there is
+no constructed-language precedent among the 350 registry entries, so no value strictly describes
+the audio. `en` is the pragmatic reading — every label, the description, and all metadata are
+English — and it is what the schema will accept. Set in both `openpeon.json` and the registry
+entry below, so the two agree.
 
 ## Execute: the submission runbook
 
@@ -71,7 +65,7 @@ curl -sO https://raw.githubusercontent.com/PeonPing/registry/main/.github/script
 python3 quality-check.py .          # expect: Blocks 0 | Warnings 0 | Verdict GOLD
 ```
 
-**2. Settle `language`**, and re-confirm `license` is still what you want.
+**2. Re-confirm `license` and `language`** are still what you want (`fair-use` / `en`).
 
 **3. Fill the `dag-dag.mp3` provenance row in `SOURCES.md`** — it is still blank, and a public
 registry listing invites exactly that question.
@@ -113,14 +107,14 @@ it from the GitHub account anyway, and it is a recommendation to the reviewer, n
     "session.start", "task.acknowledge", "task.progress", "task.complete",
     "task.error", "input.required", "resource.limit", "user.spam", "session.end"
   ],
-  "language": "TODO — see above, this is the open decision",
+  "language": "en",
   "license": "fair-use",
   "sound_count": 15,
-  "total_size_bytes": 365765,
+  "total_size_bytes": 365785,
   "source_repo": "pwillia7/openpeon-simlish",
   "source_ref": "v0.2.1",
   "source_path": ".",
-  "manifest_sha256": "16a1d2739d261af81537d4f36c0796590cdd739fd13754573fd10ecf467db41b",
+  "manifest_sha256": "f233634454e5bb86064bc563e92bf0f8238425bb1da1a512e6d8dd950404b094",
   "tags": ["gaming", "the-sims", "simlish", "voice", "fan-made"],
   "preview_sounds": ["sul-sul-female.mp3", "simlish-happy-male.mp3"],
   "added": "TODO — submission date, YYYY-MM-DD",
