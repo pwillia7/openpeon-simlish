@@ -60,13 +60,29 @@ utterances, split apart (see Processing).
 | `sounds/sfx-minigame-success.mp3` | `minigame-success.mp3` | https://www.101soundboards.com/sounds/32932791-24-minigame-success |
 | `sounds/sfx-wish-fulfilled.mp3` | `wish-fulfilled.mp3` | https://www.101soundboards.com/sounds/32932729-46-wish-fufilled |
 
-### ⚠️ Provenance gap
+### Weaker provenance — the farewell
 
-| Final file | Original | Source | Phrase identified? |
-|---|---|---|---|
-| `sounds/dag-dag.mp3` | `dag-dag.mp3` | **Unrecorded.** Supplied directly by the pack author, not by the audition downloader. Game, rip, and source page all unknown. | **Claimed, not verified.** "Dag Dag" (goodbye) is the contributor's identification. |
+| Final file | Original | Game / source | Source page | Phrase identified? |
+|---|---|---|---|---|
+| `sounds/dag-dag.mp3` | `dag-dag.mp3` | **The Sims 4**, captured from gameplay footage — not a direct asset rip | https://www.youtube.com/watch?v=QZNBgpNbvG4 — *"Sims 4 funny moment: Dag Dag... Uh Uh"* | **Partly.** "Dag Dag" is a documented Simlish farewell and the uploader names it in the video title, but we did not verify it against a game asset the way we did Sul Sul. |
 
-This row must be filled in before the pack is submitted to the registry.
+This is the one clip that does not come from the v3.2 audition batch, and its provenance is
+materially weaker than everything else here. Three caveats worth stating plainly:
+
+- **It is a screen capture, not an extracted asset.** Every other clip comes from a game-file rip
+  (ModTheSims) or an asset-hosting site (101soundboards). This one is audio lifted from a YouTube
+  video of someone playing, so it carries whatever the recording and YouTube's encoding added.
+  That is the source of the background noise discussed below, and why no filter removes it.
+- **It is Sims 4.** Everything else is Sims 3 or Sims 3 Mobile, so this is a different voice cast
+  from the rest of the pack.
+- **The phrase rests on the uploader's title**, not on our own identification.
+
+Extracted with `yt-dlp` from 3.25–6.25 s of that video, then silence-trimmed and normalised to
+−18 LUFS at capture time; this pack applied a further −1.5 dB of linear gain to bring it to the
+pack target, so it has been through two normalisation passes (both linear — no compression).
+
+A cleaner `Dag Dag` from a direct asset rip would improve the pack and is tracked in
+`TODO_AUDIO.md`.
 
 Labels follow the same rule as filenames: only the Sul Sul clips carry a Simlish phrase, and
 `dag-dag` carries one on the contributor's word. Everything else is labelled by register —
@@ -74,8 +90,8 @@ never invented as "Vadish", "Yibs", or similar.
 
 ## Processing
 
-Raw downloads live in `simlish-audition-v3_2/` (git-ignored, never published). Every clip in the
-pack derives from that batch and nothing else.
+Raw downloads live in `simlish-audition-v3_2/` (git-ignored, never published). Every clip derives
+from that batch except `dag-dag.mp3`, which was captured separately (see above).
 
 - **Splitting.** Six of the Sims 3 Mobile assets each contained several separate Simlish
   utterances with genuine gaps between them (0.22–0.64 s of silence at −45 dB). Those were split
@@ -92,7 +108,8 @@ pack derives from that batch and nothing else.
   0.1 LU, which stops any one clip jumping out. `dag-dag` came down 1.5 dB; the Sul Suls came up
   3–6 dB.
 - **Encoding.** LAME 96 kbps CBR mono at each source's native rate (22.05 or 32 kHz);
-  `dag-dag` at 128 kbps, 48 kHz, downmixed from stereo to mono for consistency with the rest.
+  `dag-dag` at 128 kbps, 48 kHz, downmixed from stereo to mono for consistency with the rest (it
+  had already been encoded once at capture, so it is the pack's one two-generation file).
   Every clip is a single lossy generation from the original download — never a re-encode of a
   re-encode. 96 kbps clears the registry quality gate's 64 kbps floor and exceeds every source's
   own bitrate, so the container is not the limiting factor.
@@ -102,4 +119,5 @@ pack derives from that batch and nothing else.
   It ships unprocessed rather than damaged.
 
 Acquisition is reproducible via `download_simlish_phrase_candidates_v3_2.sh`, which records the
-exact URLs above. `dag-dag.mp3` is the exception — it was not downloaded by that script.
+exact URLs above. `dag-dag.mp3` is the exception: it was captured separately with `yt-dlp` from
+the YouTube source listed above.

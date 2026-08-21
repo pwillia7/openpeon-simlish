@@ -67,13 +67,14 @@ python3 quality-check.py .          # expect: Blocks 0 | Warnings 0 | Verdict GO
 
 **2. Re-confirm `license` and `language`** are still what you want (`fair-use` / `en`).
 
-**3. Fill the `dag-dag.mp3` provenance row in `SOURCES.md`** — it is still blank, and a public
-registry listing invites exactly that question.
+**3. Provenance is recorded** — `dag-dag.mp3` traces to a YouTube capture of Sims 4 gameplay
+(see `SOURCES.md`). It is the pack's weakest source and worth replacing, but it is no longer
+undocumented.
 
 **4. Tag and push.** The registry pins an immutable ref, so tag only the tested tree:
 
 ```sh
-git tag v0.3.0 && git push origin v0.3.0
+git tag v0.3.1 && git push origin v0.3.1
 ```
 
 **5. Recompute the entry values** — any audio or manifest change invalidates all three:
@@ -91,7 +92,7 @@ name uniqueness, and runs the audio quality gate. Then a maintainer reviews.
 
 ### Draft entry
 
-Values current as of pack v0.3.0. `trust_tier` is `community` per CONTRIBUTING — CI recomputes
+Values current as of pack v0.3.1. `trust_tier` is `community` per CONTRIBUTING — CI recomputes
 it from the GitHub account anyway, and it is a recommendation to the reviewer, not a claim.
 `quality` is assigned by the gate; do not set it yourself.
 
@@ -99,7 +100,7 @@ it from the GitHub account anyway, and it is a recommendation to the reviewer, n
 {
   "name": "simlish",
   "display_name": "Simlish",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "An unofficial fan-made Simlish sound pack for coding events.",
   "author": { "name": "pwillia7", "github": "pwillia7" },
   "trust_tier": "community",
@@ -112,9 +113,9 @@ it from the GitHub account anyway, and it is a recommendation to the reviewer, n
   "sound_count": 22,
   "total_size_bytes": 372685,
   "source_repo": "pwillia7/openpeon-simlish",
-  "source_ref": "v0.3.0",
+  "source_ref": "v0.3.1",
   "source_path": ".",
-  "manifest_sha256": "34a199ab5089398c1d0f70247d8cab4b65a731c35d01ee2a458361ca53a4d715",
+  "manifest_sha256": "ac59ed2fa9d2b14d6e333a09aafbdcd6c9f4c96a63cb85e81c6970fc9ded7046",
   "tags": ["gaming", "the-sims", "simlish", "voice", "fan-made"],
   "preview_sounds": ["sul-sul-female.mp3", "simlish-happy-male.mp3"],
   "added": "TODO — submission date, YYYY-MM-DD",

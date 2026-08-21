@@ -28,13 +28,14 @@ phrase in it. Contextual asset names ("happy0", "angry0") are not evidence of sp
 
 ## Known work items
 
-1. **Replace or document `dag-dag.mp3`.** Two problems in one file. Its provenance row in
-   `SOURCES.md` is empty — game, rip, and source page unknown, and the "Dag Dag" identification
-   is the contributor's rather than ours. It also carries audible background noise that survives
-   filtering: five chains were auditioned (band-limit, two FFT denoise strengths,
-   non-local-means) and none helped, because the noise sits inside the speech band and the clip
-   has no noise-only region to profile from. A cleaner `Dag Dag` from a known source fixes both
-   at once, and would let `session.end` carry more than one clip.
+1. **Replace `dag-dag.mp3` with a direct asset rip.** Provenance is now recorded (a YouTube
+   capture of Sims 4 gameplay — see `SOURCES.md`), but it remains the weakest source in the pack:
+   a screen capture rather than an extracted asset, from a different game and voice cast than
+   everything else. It carries audible background noise that survives filtering — five chains
+   were auditioned (band-limit, two FFT denoise strengths, non-local-means) and none helped,
+   because the noise is baked into the recording and sits inside the speech band. A "Dag Dag"
+   pulled from Sims 3 game files would fix the noise, match the rest of the cast, and let
+   `session.end` carry more than one clip.
 2. **The Bustin' Out source is a dead end for goodbyes.**
    `simlish-audition-v3_2/03-goodbye-needs-trim/bustin-out-angry-05-bye-TRIM-ME.mp3` is the
    game's *angry* speech bank: 11.67 s holding roughly ten separate assets separated by silence,
